@@ -85,7 +85,7 @@ A API foi projetada com validação de integridade e regras de negócio centrali
    npm run start:dev
    ```
 
-A API estará disponível em `http://localhost:3000`.
+A API estará disponível em `http://localhost:3002`.
 
 ---
 

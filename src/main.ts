@@ -8,6 +8,6 @@ async function bootstrap() {
   // Habilita validação global com retorno detalhado dos erros
   app.useGlobalPipes(new ValidationPipe());
 
-  await app.listen(process.env.PORT ?? 3000);
+  await app.listen(process.env.PORT ?? 3002);
 }
 await bootstrap();
