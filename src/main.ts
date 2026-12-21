@@ -8,6 +8,8 @@ async function bootstrap() {
   // Habilita validação global com retorno detalhado dos erros
   app.useGlobalPipes(new ValidationPipe());
 
+  // Habilita CORS
+  app.enableCors({ origin: 'http://localhost:3000' });
   await app.listen(process.env.PORT ?? 3002);
 }
 await bootstrap();
